@@ -167,3 +167,10 @@ captured_local,forecast_updated_local,location,date,day_ahead,temp_min_c,temp_ma
 2026-11-29 18:59,2026-11-29 18:50,Sydney (Coastal),2026-12-03,4,22.3,34.7,Mostly sunny.,MostlySunnyPartlyCloudy,10,
 2026-11-29 18:59,2026-11-29 18:50,Sydney (Coastal),2026-12-04,5,24.2,36.4,Mostly sunny.,MostlySunnyPartlyCloudy,30,0 to 0.5 mm
 2026-11-29 18:59,2026-11-29 18:50,Sydney (Coastal),2026-12-05,6,20.8,26.7,Partly cloudy.,MostlySunnyPartlyCloudy,20,0 to 0.3 mm
+2026-11-30 07:59,2026-11-30 07:50,Sydney (Coastal),2026-11-30,0,17.3,23,Possible shower.,LightShower,40,0 to 0.7 mm
+2026-11-30 07:59,2026-11-30 07:50,Sydney (Coastal),2026-12-01,1,16.9,24.2,Partly cloudy.,MostlySunnyPartlyCloudy,10,0 to 0.2 mm
+2026-11-30 07:59,2026-11-30 07:50,Sydney (Coastal),2026-12-02,2,17.2,30.9,Partly cloudy.,MostlySunnyPartlyCloudy,10,
+2026-11-30 07:59,2026-11-30 07:50,Sydney (Coastal),2026-12-03,3,22.5,34.9,Mostly sunny.,MostlySunnyPartlyCloudy,10,
+2026-11-30 07:59,2026-11-30 07:50,Sydney (Coastal),2026-12-04,4,25.1,36.9,Partly cloudy.,MostlySunnyPartlyCloudy,30,0 to 1.1 mm
+2026-11-30 07:59,2026-11-30 07:50,Sydney (Coastal),2026-12-05,5,20.9,26.7,Partly cloudy.,MostlySunnyPartlyCloudy,20,0 to 0.3 mm
+2026-11-30 07:59,2026-11-30 07:50,Sydney (Coastal),2026-12-06,6,20.5,27.4,Partly cloudy.,MostlySunnyPartlyCloudy,30,0 to 0.2 mm
